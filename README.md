@@ -30,9 +30,34 @@
 
 ## 💻 Projects
 
-- **[QueueLess](https://github.com/Mohammed7th/queueless)**: join a queue from your phone, watch your place move, and get an email and SMS about 10 minutes before your turn. *Flutter, Firebase, Provider*
-- **[Legacy Meds Supply](https://legacymedsupply.com/)**: a live online shop for diagnostic medical equipment in Ghana. *Next.js, React, TypeScript, Firebase*
-- **Anida**: a learning platform with separate dashboards for students, facilitators and admins. *Flutter, Firebase*
+<table>
+  <tr>
+    <td width="52%"><a href="https://github.com/Mohammed7th/queueless"><img src="queueless.png" alt="QueueLess screenshot" /></a></td>
+    <td width="48%">
+      <h3>QueueLess</h3>
+      <p>Join a queue from your phone, watch your place move, and get an email and SMS about 10 minutes before your turn.</p>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart,firebase" height="28" alt="Flutter, Dart, Firebase" /></p>
+      <p><a href="https://github.com/Mohammed7th/queueless"><img src="https://img.shields.io/badge/Code-181717?style=flat-square&logo=github&logoColor=white" alt="Code" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="52%"><a href="https://legacymedsupply.com/"><img src="legacy-meds.png" alt="Legacy Meds Supply screenshot" /></a></td>
+    <td width="48%">
+      <h3>Legacy Meds Supply</h3>
+      <p>A live online shop for diagnostic medical equipment in Ghana, with search, a wishlist and a cart.</p>
+      <p><img src="https://skillicons.dev/icons?i=nextjs,react,ts,firebase" height="28" alt="Next.js, React, TypeScript, Firebase" /></p>
+      <p><a href="https://legacymedsupply.com/"><img src="https://img.shields.io/badge/Visit_the_shop-2F81F7?style=flat-square" alt="Visit the shop" /></a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="52%"><img src="anida.png" alt="Anida screenshot" /></td>
+    <td width="48%">
+      <h3>Anida</h3>
+      <p>A learning platform with separate dashboards for students, facilitators and admins.</p>
+      <p><img src="https://skillicons.dev/icons?i=flutter,dart,firebase" height="28" alt="Flutter, Dart, Firebase" /></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
